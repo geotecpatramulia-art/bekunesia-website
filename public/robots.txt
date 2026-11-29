@@ -1,0 +1,4 @@
+# BEKUNESIA pre-launch: crawling allowed so search engines can read the HTML noindex directive.
+# Publish a Sitemap directive only after indexable production pages are approved.
+User-agent: *
+Allow: /
