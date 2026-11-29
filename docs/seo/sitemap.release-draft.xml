@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Draft: publish only after root URL is approved for indexing. Add other languages only after their distinct indexable URLs exist. -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bekunesia.com/</loc></url>
+<!-- Release draft: do not publish or submit until all listed URLs are indexable and production launch is approved. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bekunesia.com/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bekunesia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bekunesia.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bekunesia.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bekunesia.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bekunesia.com/"/>
+  </url>
+  <url>
+    <loc>https://bekunesia.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bekunesia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bekunesia.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bekunesia.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bekunesia.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bekunesia.com/"/>
+  </url>
+  <url>
+    <loc>https://bekunesia.com/zh-cn/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bekunesia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bekunesia.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bekunesia.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bekunesia.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bekunesia.com/"/>
+  </url>
+  <url>
+    <loc>https://bekunesia.com/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bekunesia.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bekunesia.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bekunesia.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bekunesia.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bekunesia.com/"/>
+  </url>
 </urlset>
